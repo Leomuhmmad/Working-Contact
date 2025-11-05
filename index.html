@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"/>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="wrapper">
+    <header>Send Us A Message</header>
+    <form action="contact.php" method="POST">
+      <div class="db1-field">
+        <div class="field">
+          <input type="text" name="name" placeholder="Enter Your Name" required>
+          <i class="fas fa-user"></i>
+        </div>
+        <div class="field">
+          <input type="email" name="email" placeholder="Enter Your Email" required>
+          <i class="fas fa-envelope"></i>
+        </div>
+      </div>
+      <div class="db1-field">
+        <div class="field">
+          <input type="text" name="phone" placeholder="Enter Your Phone">
+          <i class="fas fa-phone-alt"></i>
+        </div>
+        <div class="field">
+          <input type="text" name="website" placeholder="Enter Your Website">
+          <i class="fas fa-globe"></i>
+        </div>
+      </div>
+      <div class="message">
+        <textarea name="message" placeholder="Write Your Message Here..." required></textarea>
+        <i class="material-icons">message</i>
+      </div>
+      <div class="button-area">
+        <button type="submit">Send Message</button>
+        <span>Sending Your Message...</span>
+      </div>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
